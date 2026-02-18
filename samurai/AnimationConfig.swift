@@ -60,7 +60,7 @@ struct AnimationConfig {
     static let enemyMaxHP: Int    = 80
     static let playerAttackDmg: Int = 15
     static let enemyAttackDmg: Int  = 10
-    static let attackRange: CGFloat = 180
+    static let attackRange: CGFloat = 90
     static let chaseRange: CGFloat  = 800  // wider chase range
 
     // Physics categories

@@ -24,7 +24,7 @@ final class GameScene: SKScene, SKPhysicsContactDelegate {
         // Camera — MUST be set up first
         cameraNode = SKCameraNode()
         cameraNode.position = CGPoint(x: frame.midX, y: frame.midY)
-        cameraNode.setScale(1.6)
+        cameraNode.setScale(2.1)
         addChild(cameraNode)
         self.camera = cameraNode
 
@@ -57,7 +57,7 @@ final class GameScene: SKScene, SKPhysicsContactDelegate {
     private func layoutCamera() {
         guard let cam = cameraNode else { return }
         cam.position = CGPoint(x: frame.midX, y: frame.midY)
-        cam.setScale(1.6)
+        cam.setScale(2.1)
     }
 
     // MARK: - Setup Background

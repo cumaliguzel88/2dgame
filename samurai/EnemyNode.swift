@@ -88,13 +88,13 @@ final class EnemyNode: SKSpriteNode {
         body.collisionBitMask = AnimationConfig.groundCategory | AnimationConfig.wallCategory
         self.physicsBody = body
 
-        // Setup HP bar
-        hpBarBG.position = CGPoint(x: 0, y: size.height / 2 + 10)
+        // Setup HP bar (closer to head)
+        hpBarBG.position = CGPoint(x: 0, y: size.height / 2 - 20)
         hpBarBG.zPosition = 20
         addChild(hpBarBG)
 
         hpBarFill.anchorPoint = CGPoint(x: 0, y: 0.5)
-        hpBarFill.position = CGPoint(x: -hpBarWidth / 2, y: size.height / 2 + 10)
+        hpBarFill.position = CGPoint(x: -hpBarWidth / 2, y: size.height / 2 - 20)
         hpBarFill.zPosition = 21
         addChild(hpBarFill)
         
@@ -208,7 +208,7 @@ final class EnemyNode: SKSpriteNode {
         hpBarBG.xScale = sign / nodeScale
         hpBarFill.xScale = sign / nodeScale
         hpBarFill.anchorPoint = CGPoint(x: sign < 0 ? 1 : 0, y: 0.5)
-        hpBarFill.position = CGPoint(x: sign < 0 ? hpBarWidth / 2 : -hpBarWidth / 2, y: size.height / 2 + 10)
+        hpBarFill.position = CGPoint(x: sign < 0 ? hpBarWidth / 2 : -hpBarWidth / 2, y: size.height / 2 - 20)
     }
 
     // MARK: - State Machine

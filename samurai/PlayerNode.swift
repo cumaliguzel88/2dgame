@@ -87,13 +87,13 @@ final class PlayerNode: SKSpriteNode {
         body.collisionBitMask = AnimationConfig.groundCategory | AnimationConfig.wallCategory
         self.physicsBody = body
 
-        // Setup HP bar
-        hpBarBG.position = CGPoint(x: 0, y: size.height / 2 + 10)
+        // Setup HP bar (closer to head)
+        hpBarBG.position = CGPoint(x: 0, y: size.height / 2 - 20)
         hpBarBG.zPosition = 20
         addChild(hpBarBG)
 
         hpBarFill.anchorPoint = CGPoint(x: 0, y: 0.5)
-        hpBarFill.position = CGPoint(x: -hpBarWidth / 2, y: size.height / 2 + 10)
+        hpBarFill.position = CGPoint(x: -hpBarWidth / 2, y: size.height / 2 - 20)
         hpBarFill.zPosition = 21
         addChild(hpBarFill)
 
